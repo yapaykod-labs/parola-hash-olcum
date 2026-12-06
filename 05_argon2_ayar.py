@@ -21,8 +21,9 @@ def sure_olc(bellek_kib: int, tur: int) -> float:
 
 for bellek_mib in (64, 128, 256):
     tur = 1
-    while sure_olc(bellek_mib * 1024, tur) < HEDEF_MS and tur < EN_FAZLA_TUR:
-        tur += 1
     sure = sure_olc(bellek_mib * 1024, tur)
+    while sure < HEDEF_MS and tur < EN_FAZLA_TUR:
+        tur += 1
+        sure = sure_olc(bellek_mib * 1024, tur)  # karar da çıktı da aynı medyandan
     not_ = "" if sure >= HEDEF_MS else f"  (hedefe {EN_FAZLA_TUR} turda ulaşılamadı, belleği artır)"
     print(f"bellek={bellek_mib:>4} MiB  t={tur:>2}  ->  {sure:6.1f} ms{not_}")

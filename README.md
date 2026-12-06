@@ -37,19 +37,20 @@ Aralıklar üç çalıştırmadan (`sonuclar/07_*.txt`). "Sınırsız" sürüm, 
 |---|---|
 | `01_tuz.py` | Tuzsuz hash'te aynı parolanın aynı özeti, tuzla farklı özetler |
 | `02_hiz_karsilastirma.py` | Altı yöntemin tek çağrı süresi |
-| `03_pbkdf2_kayit.py` | PBKDF2 kaydı üretme, doğrulama, bozuk kayıtları reddetme |
+| `03_pbkdf2_kayit.py` | PBKDF2 kaydı üretme, doğrulama; bozuk, boş ve aşırı tur sayılı kayıtları reddetme |
 | `04_argon2_bcrypt_ornek.py` | argon2-cffi ve bcrypt ile temel kullanım |
-| `05_argon2_ayar.py` | Üç bellek düzeyinde ~250 ms hedefine ulaşan tur sayısı (7 denemenin medyanı) |
+| `05_argon2_ayar.py` | Üç bellek düzeyinde ~250 ms hedefine ulaşan tur sayısı (7 denemenin medyanı; sınıra yakın ayarlarda çalıştırmalar arasında bir tur oynayabilir) |
 | `06_paralellik.py` | Aynı ayarda p=1 ile p=4 süre farkı |
 | `07_eszamanli_giris.py` | 64 eş zamanlı doğrulama, sınırsız ve Semaphore'lu; her yöntem ayrı süreçte, bellek tepesi psutil ile |
-| `08_sinirli_dogrulama.py` | Makaledeki Semaphore'lu async doğrulama örneği |
+| `08_sinirli_dogrulama.py` | Makaledeki async doğrulama örneği: ayrı iş parçacığı havuzu (16) ve kayıttaki Argon2 ayarlarına üst sınır |
 | `09_bcrypt_72_bayt.py` | Türkçe karakterli 72 karakterlik parolanın 144 bayt tutması ve bcrypt 5'in hatası |
-| `10_biber.py` | HMAC ile biber; `PAROLA_BIBERI` ortam değişkeni ister |
+| `10_biber.py` | HMAC ile biber ve bcrypt; en az 32 baytlık `PAROLA_BIBERI` ister, bozuk ya da aşırı maliyetli kaydı reddeder |
 | `11_unicode_nfc.py` | Aynı görünen iki parolanın NFC olmadan reddedilmesi |
-| `12_md5_goc.py` | Tuzsuz MD5 tablosunu Argon2id ile sarmalayıp girişte yeniden hash'leme: koşullu UPDATE, yeniden çalıştırılabilir 1. adım, kayıttaki Argon2 ayarlarına üst sınır |
+| `12_md5_goc.py` | Tuzsuz MD5 tablosunu Argon2id ile sarmalayıp girişte yeniden hash'leme: koşullu UPDATE, yeniden çalıştırılabilir 1. adım, göç sürerken düz MD5'le giriş, kayıttaki Argon2 ayarlarına üst sınır |
 | `13_goc_yaris.py` | Göç sırasında parola değişirse koşulsuz UPDATE'in yeni parolayı kaybetmesi |
 | `14_goc_iki_kez_eski_kod.py` | Göçün ilk sürümü: 1. adım iki kez çalışınca kullanıcının kilitlenmesi |
 | `15_argon2_ayar_kontrolsuz.py` | Tur sayısı 300'e çıkarılmış bir kaydın ayar kontrolü olmadan doğrulanma süresi |
+| `16_iptal_testi.py` | İstek iptal edilince `Semaphore` + `to_thread` sınırının aşılması, iş parçacığı havuzunun aşılmaması |
 | `ham_sonuclar.py` | `02`'deki ölçümün tek tek örnekleri, CSV ve JSON |
 
 ## Çalıştırma

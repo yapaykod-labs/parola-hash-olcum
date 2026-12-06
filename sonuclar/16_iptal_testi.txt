@@ -1,0 +1,2 @@
+Semaphore(1) + to_thread: aynı anda çalışan en fazla iş = 2 (sınır 1)
+ThreadPoolExecutor(max_workers=1): aynı anda çalışan en fazla iş = 1 (sınır 1)

@@ -1,4 +1,5 @@
 import hashlib
+import hmac
 import re
 import sqlite3
 import time
@@ -17,23 +18,29 @@ for ad, parola in [("ayse", "deniz1990"), ("mert", "Galata!34")]:
 def md5_hex(parola: str) -> str:
     return hashlib.md5(parola.encode()).hexdigest()
 
+def ham_md5_mu(kayit: str) -> bool:
+    return re.fullmatch(r"[0-9a-fA-F]{32}", kayit) is not None
+
 def ayar_makul(kayit: str) -> bool:
     # kayıttaki ayarlar bizim sınırlarımızı aşıyorsa hesaplamaya hiç girme
+    if len(kayit) > 200:
+        return False
     try:
         p = extract_parameters(kayit)
     except InvalidHashError:
         return False
-    return p.type is Type.ID and p.memory_cost <= 256 * 1024 and p.time_cost <= 10 and p.parallelism <= 8
+    return p.type is Type.ID and p.memory_cost <= 256 * 1024 and p.time_cost <= 16 and p.parallelism <= 8
 
 # 1. adım: herkesi tek seferde sarmala, düz MD5 tablodan silinsin
 def sarmala():
+    # büyük tabloda satırları parça parça oku (ör. WHERE ad > ? ORDER BY ad LIMIT 1000)
     for ad, eski in db.execute("SELECT ad, ozet FROM uyeler").fetchall():
-        if not re.fullmatch(r"[0-9a-fA-F]{32}", eski or ""):
-            continue  # zaten sarmalanmış ya da Argon2id: yeniden çalıştırınca ikinci kez sarmalama
+        if not isinstance(eski, str) or not ham_md5_mu(eski):
+            continue  # zaten sarmalanmış, Argon2id ya da bozuk: yeniden çalıştırınca ikinci kez sarmalama
+        yeni = SARMAL + ph.hash(eski.lower())  # pahalı hesap, yazma işleminin dışında
         # yalnızca hâlâ aynı düz MD5 duruyorsa değiştir (bu arada parolasını değiştireni ezme)
-        db.execute("UPDATE uyeler SET ozet = ? WHERE ad = ? AND ozet = ?",
-                   (SARMAL + ph.hash(eski.lower()), ad, eski))
-    db.commit()
+        db.execute("UPDATE uyeler SET ozet = ? WHERE ad = ? AND ozet = ?", (yeni, ad, eski))
+        db.commit()  # kısa işlem: girişler tabloyu beklemesin
 
 sarmala()
 sarmala()  # yarıda kalıp yeniden başlatılmış gibi: kimseye dokunmamalı
@@ -41,10 +48,17 @@ sarmala()  # yarıda kalıp yeniden başlatılmış gibi: kimseye dokunmamalı
 # 2. adım: giriş sırasında doğrula, gerekiyorsa tam yeniden hash'le
 def giris(ad: str, parola: str) -> bool:
     satir = db.execute("SELECT ozet FROM uyeler WHERE ad = ?", (ad,)).fetchone()
-    if satir is None or not satir[0]:
-        ph.hash(parola)  # olmayan kullanıcıda da benzer süre harca
+    if satir is None or not isinstance(satir[0], str):
+        ph.hash(parola)  # olmayan kullanıcıda (ya da bozuk kayıtta) da benzer süre harca
         return False
     kayit = satir[0]
+    if ham_md5_mu(kayit):
+        # göç bu satıra henüz gelmedi: kullanıcıyı kilitleme, doğrula ve doğrudan yükselt
+        if not hmac.compare_digest(md5_hex(parola), kayit.lower()):
+            return False
+        db.execute("UPDATE uyeler SET ozet = ? WHERE ad = ? AND ozet = ?", (ph.hash(parola), ad, kayit))
+        db.commit()
+        return True
     sarmal = kayit.startswith(SARMAL)
     argon_kaydi = kayit.removeprefix(SARMAL)
     if not ayar_makul(argon_kaydi):
@@ -66,6 +80,10 @@ for ad, ozet in db.execute("SELECT ad, ozet FROM uyeler"):
     print(ad, ozet[:32] + "...")
 print("tekrar giriş :", giris("ayse", "deniz1990"))
 print("mert (1. adım iki kez çalıştı):", giris("mert", "Galata!34"))
+
+# göç sırasında henüz sarmalanmamış bir hesap
+db.execute("INSERT INTO uyeler VALUES (?, ?)", ("ece", md5_hex("Moda-2003")))
+print("ece (henüz düz MD5):", giris("ece", "Moda-2003"))
 
 # kayıttaki tur sayısı 3'ten 300'e çıkarılmış bir hesap
 db.execute("INSERT INTO uyeler VALUES (?, ?)", ("can", ph.hash("x").replace(",t=3,", ",t=300,")))

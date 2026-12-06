@@ -1,4 +1,4 @@
-pbkdf2_sha256$600000$HnDbnNcImGsAlcb6ilE+sA==$ZoCmyAYsYdiQBHu78NDftYTV1j44yiIIvFq2FE0JOic=
+pbkdf2_sha256$600000$xwZPaPnRn3H0qDx9HOYQWQ==$51cTYFeruLbWK+MGTXeRFHCgbNeZUV61yj/IXp+9wTE=
 True False
   bozuk kayıt reddedildi: tur sayısı izin verilen aralıkta değil
 False
@@ -7,4 +7,6 @@ False
   bozuk kayıt reddedildi: bilinmeyen kayıt biçimi
 False
   bozuk kayıt reddedildi: geçersiz base64
+False
+  bozuk kayıt reddedildi: kayıt türü ya da uzunluğu beklenmedik
 False

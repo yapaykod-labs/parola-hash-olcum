@@ -1,3 +1,3 @@
-bellek=  64 MiB  t=12  ->   266.8 ms
-bellek= 128 MiB  t= 6  ->   291.8 ms
-bellek= 256 MiB  t= 3  ->   318.2 ms
+bellek=  64 MiB  t=11  ->   260.0 ms
+bellek= 128 MiB  t= 5  ->   283.4 ms
+bellek= 256 MiB  t= 3  ->   339.4 ms

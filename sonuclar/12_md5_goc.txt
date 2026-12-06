@@ -1,7 +1,8 @@
 yanlış parola: False
 doğru parola : True
-ayse $argon2id$v=19$m=65536,t=3,p=4$p...
+ayse $argon2id$v=19$m=65536,t=3,p=4$5...
 mert md5+$argon2id$v=19$m=65536,t=3,p...
 tekrar giriş : True
 mert (1. adım iki kez çalıştı): True
+ece (henüz düz MD5): True
 t=300 kaydı   : False, 0 ms
