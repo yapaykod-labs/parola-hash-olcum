@@ -1,0 +1,2 @@
+koşulsuz UPDATE: YENİ PAROLA KAYBOLDU, eski parola geri geldi
+koşullu UPDATE (WHERE ozet = okunan): yeni parola geçerli (doğru)

@@ -1,0 +1,10 @@
+pbkdf2_sha256$600000$HnDbnNcImGsAlcb6ilE+sA==$ZoCmyAYsYdiQBHu78NDftYTV1j44yiIIvFq2FE0JOic=
+True False
+  bozuk kayıt reddedildi: tur sayısı izin verilen aralıkta değil
+False
+  bozuk kayıt reddedildi: geçersiz base64
+False
+  bozuk kayıt reddedildi: bilinmeyen kayıt biçimi
+False
+  bozuk kayıt reddedildi: geçersiz base64
+False

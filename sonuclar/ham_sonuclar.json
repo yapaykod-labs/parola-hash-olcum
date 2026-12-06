@@ -1,0 +1,1134 @@
+{
+  "ortam": {
+    "python": "3.12.10",
+    "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+    "isletim_sistemi": "Windows-11",
+    "mantiksal_cekirdek": 32,
+    "paketler": {
+      "argon2-cffi": "25.1.0",
+      "argon2-cffi-bindings": "26.2.0",
+      "bcrypt": "5.1.0",
+      "psutil": "7.1.3"
+    }
+  },
+  "ozet": {
+    "MD5": {
+      "medyan_ms": 0.0004,
+      "p95_ms": 0.0004,
+      "en_az_ms": 0.0004,
+      "en_cok_ms": 0.0004
+    },
+    "SHA-256": {
+      "medyan_ms": 0.0004,
+      "p95_ms": 0.0004,
+      "en_az_ms": 0.0004,
+      "en_cok_ms": 0.0004
+    },
+    "PBKDF2-SHA256 (600.000 tur)": {
+      "medyan_ms": 147.6402,
+      "p95_ms": 149.3713,
+      "en_az_ms": 146.8585,
+      "en_cok_ms": 149.7391
+    },
+    "bcrypt (cost 12)": {
+      "medyan_ms": 156.5412,
+      "p95_ms": 157.6637,
+      "en_az_ms": 155.2443,
+      "en_cok_ms": 157.7834
+    },
+    "scrypt (N=2^17, r=8, p=1)": {
+      "medyan_ms": 289.244,
+      "p95_ms": 292.7282,
+      "en_az_ms": 287.9864,
+      "en_cok_ms": 293.7812
+    },
+    "Argon2id (19 MiB, t=2, p=1)": {
+      "medyan_ms": 12.7282,
+      "p95_ms": 12.9707,
+      "en_az_ms": 12.6046,
+      "en_cok_ms": 13.0967
+    }
+  },
+  "ornekler": [
+    {
+      "yontem": "MD5",
+      "ornek": 1,
+      "cagri_basina_ms": 0.0004,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 2,
+      "cagri_basina_ms": 0.000408,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 3,
+      "cagri_basina_ms": 0.000405,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 4,
+      "cagri_basina_ms": 0.000403,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 5,
+      "cagri_basina_ms": 0.000395,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 6,
+      "cagri_basina_ms": 0.000393,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 7,
+      "cagri_basina_ms": 0.000394,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 8,
+      "cagri_basina_ms": 0.000394,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 9,
+      "cagri_basina_ms": 0.000391,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 10,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 11,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 12,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 13,
+      "cagri_basina_ms": 0.000406,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 14,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 15,
+      "cagri_basina_ms": 0.000397,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 16,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 17,
+      "cagri_basina_ms": 0.000397,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 18,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 19,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 20,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 21,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 22,
+      "cagri_basina_ms": 0.000397,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 23,
+      "cagri_basina_ms": 0.000395,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 24,
+      "cagri_basina_ms": 0.000396,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 25,
+      "cagri_basina_ms": 0.000395,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 26,
+      "cagri_basina_ms": 0.000393,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 27,
+      "cagri_basina_ms": 0.000392,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 28,
+      "cagri_basina_ms": 0.000391,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 29,
+      "cagri_basina_ms": 0.000392,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "MD5",
+      "ornek": 30,
+      "cagri_basina_ms": 0.000391,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 1,
+      "cagri_basina_ms": 0.000401,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 2,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 3,
+      "cagri_basina_ms": 0.000401,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 4,
+      "cagri_basina_ms": 0.000401,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 5,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 6,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 7,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 8,
+      "cagri_basina_ms": 0.000404,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 9,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 10,
+      "cagri_basina_ms": 0.000405,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 11,
+      "cagri_basina_ms": 0.000404,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 12,
+      "cagri_basina_ms": 0.000403,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 13,
+      "cagri_basina_ms": 0.000403,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 14,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 15,
+      "cagri_basina_ms": 0.000405,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 16,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 17,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 18,
+      "cagri_basina_ms": 0.000406,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 19,
+      "cagri_basina_ms": 0.0004,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 20,
+      "cagri_basina_ms": 0.000405,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 21,
+      "cagri_basina_ms": 0.000401,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 22,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 23,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 24,
+      "cagri_basina_ms": 0.000408,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 25,
+      "cagri_basina_ms": 0.000399,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 26,
+      "cagri_basina_ms": 0.000405,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 27,
+      "cagri_basina_ms": 0.000402,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 28,
+      "cagri_basina_ms": 0.000401,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 29,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "SHA-256",
+      "ornek": 30,
+      "cagri_basina_ms": 0.000398,
+      "ornekteki_cagri": 10000
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 1,
+      "cagri_basina_ms": 147.5643,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 2,
+      "cagri_basina_ms": 148.2217,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 3,
+      "cagri_basina_ms": 149.3713,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 4,
+      "cagri_basina_ms": 148.047,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 5,
+      "cagri_basina_ms": 148.118,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 6,
+      "cagri_basina_ms": 148.0114,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 7,
+      "cagri_basina_ms": 149.2354,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 8,
+      "cagri_basina_ms": 149.7391,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 9,
+      "cagri_basina_ms": 148.7556,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 10,
+      "cagri_basina_ms": 148.1779,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 11,
+      "cagri_basina_ms": 147.6393,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 12,
+      "cagri_basina_ms": 147.6376,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 13,
+      "cagri_basina_ms": 147.7456,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 14,
+      "cagri_basina_ms": 147.5549,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 15,
+      "cagri_basina_ms": 147.3089,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 16,
+      "cagri_basina_ms": 147.5312,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 17,
+      "cagri_basina_ms": 147.042,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 18,
+      "cagri_basina_ms": 147.3493,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 19,
+      "cagri_basina_ms": 147.4963,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 20,
+      "cagri_basina_ms": 147.6166,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 21,
+      "cagri_basina_ms": 147.5963,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 22,
+      "cagri_basina_ms": 146.8585,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 23,
+      "cagri_basina_ms": 147.1918,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 24,
+      "cagri_basina_ms": 146.944,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 25,
+      "cagri_basina_ms": 147.6039,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 26,
+      "cagri_basina_ms": 147.6735,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 27,
+      "cagri_basina_ms": 147.9832,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 28,
+      "cagri_basina_ms": 147.9005,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 29,
+      "cagri_basina_ms": 147.987,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "PBKDF2-SHA256 (600.000 tur)",
+      "ornek": 30,
+      "cagri_basina_ms": 147.6412,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 1,
+      "cagri_basina_ms": 155.3661,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 2,
+      "cagri_basina_ms": 156.5917,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 3,
+      "cagri_basina_ms": 157.7834,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 4,
+      "cagri_basina_ms": 157.2148,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 5,
+      "cagri_basina_ms": 156.6504,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 6,
+      "cagri_basina_ms": 156.2064,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 7,
+      "cagri_basina_ms": 155.5661,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 8,
+      "cagri_basina_ms": 155.3065,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 9,
+      "cagri_basina_ms": 155.3956,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 10,
+      "cagri_basina_ms": 155.3127,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 11,
+      "cagri_basina_ms": 156.8115,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 12,
+      "cagri_basina_ms": 157.3966,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 13,
+      "cagri_basina_ms": 156.7933,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 14,
+      "cagri_basina_ms": 156.3178,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 15,
+      "cagri_basina_ms": 155.839,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 16,
+      "cagri_basina_ms": 155.3737,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 17,
+      "cagri_basina_ms": 155.2889,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 18,
+      "cagri_basina_ms": 157.6637,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 19,
+      "cagri_basina_ms": 157.4478,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 20,
+      "cagri_basina_ms": 156.9652,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 21,
+      "cagri_basina_ms": 156.4117,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 22,
+      "cagri_basina_ms": 156.5332,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 23,
+      "cagri_basina_ms": 157.5393,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 24,
+      "cagri_basina_ms": 157.1098,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 25,
+      "cagri_basina_ms": 156.5493,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 26,
+      "cagri_basina_ms": 155.9586,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 27,
+      "cagri_basina_ms": 155.478,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 28,
+      "cagri_basina_ms": 155.2443,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 29,
+      "cagri_basina_ms": 157.4092,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "bcrypt (cost 12)",
+      "ornek": 30,
+      "cagri_basina_ms": 157.1993,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 1,
+      "cagri_basina_ms": 289.0273,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 2,
+      "cagri_basina_ms": 289.784,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 3,
+      "cagri_basina_ms": 291.8771,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 4,
+      "cagri_basina_ms": 290.0574,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 5,
+      "cagri_basina_ms": 289.9547,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 6,
+      "cagri_basina_ms": 289.0582,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 7,
+      "cagri_basina_ms": 288.8096,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 8,
+      "cagri_basina_ms": 289.6172,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 9,
+      "cagri_basina_ms": 288.6328,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 10,
+      "cagri_basina_ms": 289.0976,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 11,
+      "cagri_basina_ms": 288.7718,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 12,
+      "cagri_basina_ms": 290.2572,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 13,
+      "cagri_basina_ms": 293.7812,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 14,
+      "cagri_basina_ms": 291.1272,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 15,
+      "cagri_basina_ms": 289.7092,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 16,
+      "cagri_basina_ms": 289.3904,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 17,
+      "cagri_basina_ms": 289.5544,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 18,
+      "cagri_basina_ms": 288.834,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 19,
+      "cagri_basina_ms": 289.5406,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 20,
+      "cagri_basina_ms": 289.0574,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 21,
+      "cagri_basina_ms": 288.8812,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 22,
+      "cagri_basina_ms": 288.9182,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 23,
+      "cagri_basina_ms": 288.5571,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 24,
+      "cagri_basina_ms": 292.7282,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 25,
+      "cagri_basina_ms": 290.3956,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 26,
+      "cagri_basina_ms": 288.8615,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 27,
+      "cagri_basina_ms": 288.9737,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 28,
+      "cagri_basina_ms": 287.9864,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 29,
+      "cagri_basina_ms": 289.4265,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "scrypt (N=2^17, r=8, p=1)",
+      "ornek": 30,
+      "cagri_basina_ms": 289.0904,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 1,
+      "cagri_basina_ms": 12.9035,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 2,
+      "cagri_basina_ms": 12.7394,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 3,
+      "cagri_basina_ms": 12.8881,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 4,
+      "cagri_basina_ms": 12.716,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 5,
+      "cagri_basina_ms": 12.6163,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 6,
+      "cagri_basina_ms": 12.8772,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 7,
+      "cagri_basina_ms": 12.6923,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 8,
+      "cagri_basina_ms": 12.8362,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 9,
+      "cagri_basina_ms": 12.6686,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 10,
+      "cagri_basina_ms": 12.6046,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 11,
+      "cagri_basina_ms": 12.8438,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 12,
+      "cagri_basina_ms": 12.6587,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 13,
+      "cagri_basina_ms": 12.6697,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 14,
+      "cagri_basina_ms": 12.9707,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 15,
+      "cagri_basina_ms": 13.0967,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 16,
+      "cagri_basina_ms": 12.9589,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 17,
+      "cagri_basina_ms": 12.7465,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 18,
+      "cagri_basina_ms": 12.6612,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 19,
+      "cagri_basina_ms": 12.7327,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 20,
+      "cagri_basina_ms": 12.7238,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 21,
+      "cagri_basina_ms": 12.7705,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 22,
+      "cagri_basina_ms": 12.7192,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 23,
+      "cagri_basina_ms": 12.6451,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 24,
+      "cagri_basina_ms": 12.8564,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 25,
+      "cagri_basina_ms": 12.7542,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 26,
+      "cagri_basina_ms": 12.6209,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 27,
+      "cagri_basina_ms": 12.7187,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 28,
+      "cagri_basina_ms": 12.6567,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 29,
+      "cagri_basina_ms": 12.7716,
+      "ornekteki_cagri": 1
+    },
+    {
+      "yontem": "Argon2id (19 MiB, t=2, p=1)",
+      "ornek": 30,
+      "cagri_basina_ms": 12.6676,
+      "ornekteki_cagri": 1
+    }
+  ]
+}

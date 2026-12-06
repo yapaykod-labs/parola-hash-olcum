@@ -1,0 +1,3 @@
+bcrypt sürümü: 5.1.0
+karakter: 72 bayt: 144
+Hata: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])

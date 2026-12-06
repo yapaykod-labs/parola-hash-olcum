@@ -1,0 +1,3 @@
+False 9 11
+normalizasyonsuz: reddedildi
+normalizasyonla: True

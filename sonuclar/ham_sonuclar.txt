@@ -1,0 +1,7 @@
+MD5                            medyan     0.0004 ms  p95     0.0004 ms  aralık 0.0004-0.0004
+SHA-256                        medyan     0.0004 ms  p95     0.0004 ms  aralık 0.0004-0.0004
+PBKDF2-SHA256 (600.000 tur)    medyan   147.6402 ms  p95   149.3713 ms  aralık 146.8585-149.7391
+bcrypt (cost 12)               medyan   156.5412 ms  p95   157.6637 ms  aralık 155.2443-157.7834
+scrypt (N=2^17, r=8, p=1)      medyan   289.2440 ms  p95   292.7282 ms  aralık 287.9864-293.7812
+Argon2id (19 MiB, t=2, p=1)    medyan    12.7282 ms  p95    12.9707 ms  aralık 12.6046-13.0967
+yazıldı: sonuclar/ham_sonuclar.csv, sonuclar/ham_sonuclar.json

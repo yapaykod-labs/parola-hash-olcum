@@ -1,0 +1,6 @@
+64 eş zamanlı giriş, Argon2id m=128 MiB t=6 p=1, os.cpu_count()=32, varsayılan iş parçacığı havuzu=32
+tek doğrulama, boş makinede: 294 ms
+sınırsız to_thread   toplam  3.35 s  saniyede  19.1 doğrulama  bekleme p50   2368 ms  p95   3323 ms  p99   3334 ms  ek bellek tepe   4098 MiB
+Semaphore(16)        toplam  3.35 s  saniyede  19.1 doğrulama  bekleme p50   2066 ms  p95   3309 ms  p99   3344 ms  ek bellek tepe   2049 MiB
+Semaphore(8)         toplam  4.22 s  saniyede  15.2 doğrulama  bekleme p50   2343 ms  p95   4184 ms  p99   4211 ms  ek bellek tepe   1025 MiB
+Semaphore(4)         toplam  5.94 s  saniyede  10.8 doğrulama  bekleme p50   3151 ms  p95   5915 ms  p99   5939 ms  ek bellek tepe    513 MiB

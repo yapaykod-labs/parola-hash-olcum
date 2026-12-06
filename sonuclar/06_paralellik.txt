@@ -1,0 +1,2 @@
+m=64 MiB t=12 p=1: medyan  267.8 ms
+m=64 MiB t=12 p=4: medyan   90.7 ms

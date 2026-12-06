@@ -1,0 +1,2 @@
+186 baytlık parola -> 64 bayt
+True False

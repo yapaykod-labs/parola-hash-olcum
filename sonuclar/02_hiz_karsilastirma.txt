@@ -1,0 +1,6 @@
+MD5                                0.0005 ms   saniyede      2,198,960 tahmin
+SHA-256                            0.0005 ms   saniyede      2,164,889 tahmin
+PBKDF2-SHA256 (600.000 tur)      147.2368 ms   saniyede              7 tahmin
+bcrypt (cost 12)                 155.7346 ms   saniyede              6 tahmin
+scrypt (N=2^17, r=8, p=1)        289.3806 ms   saniyede              3 tahmin
+Argon2id (19 MiB, t=2, p=1)       12.8784 ms   saniyede             78 tahmin
