@@ -1,7 +1,7 @@
 # Parola hash ölçümleri (YapayKod Labs #002)
 
 MD5, SHA-256, PBKDF2, bcrypt, scrypt ve Argon2id'nin aynı bilgisayardaki hızı; Argon2id ayarı, paralellik ve eş zamanlı girişte bellek tüketimi; bcrypt'in 72 bayt sınırı, Unicode normalizasyonu, biber ve eski MD5 tablosundan göç örnekleri. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
-Makale: MAKALE_URL
+Makale: https://yapaykod.com/t/76
 
 Bu depo, makaledeki her sayıyı ve her kod çıktısını kendi bilgisayarında yeniden üretebilmen için var.
 
