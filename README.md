@@ -46,8 +46,10 @@ Aralıklar üç çalıştırmadan (`sonuclar/07_*.txt`). "Sınırsız" sürüm, 
 | `09_bcrypt_72_bayt.py` | Türkçe karakterli 72 karakterlik parolanın 144 bayt tutması ve bcrypt 5'in hatası |
 | `10_biber.py` | HMAC ile biber; `PAROLA_BIBERI` ortam değişkeni ister |
 | `11_unicode_nfc.py` | Aynı görünen iki parolanın NFC olmadan reddedilmesi |
-| `12_md5_goc.py` | Tuzsuz MD5 tablosunu Argon2id ile sarmalayıp girişte yeniden hash'leme (koşullu UPDATE) |
+| `12_md5_goc.py` | Tuzsuz MD5 tablosunu Argon2id ile sarmalayıp girişte yeniden hash'leme: koşullu UPDATE, yeniden çalıştırılabilir 1. adım, kayıttaki Argon2 ayarlarına üst sınır |
 | `13_goc_yaris.py` | Göç sırasında parola değişirse koşulsuz UPDATE'in yeni parolayı kaybetmesi |
+| `14_goc_iki_kez_eski_kod.py` | Göçün ilk sürümü: 1. adım iki kez çalışınca kullanıcının kilitlenmesi |
+| `15_argon2_ayar_kontrolsuz.py` | Tur sayısı 300'e çıkarılmış bir kaydın ayar kontrolü olmadan doğrulanma süresi |
 | `ham_sonuclar.py` | `02`'deki ölçümün tek tek örnekleri, CSV ve JSON |
 
 ## Çalıştırma

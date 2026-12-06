@@ -1,6 +1,8 @@
 import hashlib
+import re
 import sqlite3
-from argon2 import PasswordHasher
+import time
+from argon2 import PasswordHasher, Type, extract_parameters
 from argon2.exceptions import VerificationError, InvalidHashError
 
 ph = PasswordHasher()
@@ -15,23 +17,41 @@ for ad, parola in [("ayse", "deniz1990"), ("mert", "Galata!34")]:
 def md5_hex(parola: str) -> str:
     return hashlib.md5(parola.encode()).hexdigest()
 
+def ayar_makul(kayit: str) -> bool:
+    # kayıttaki ayarlar bizim sınırlarımızı aşıyorsa hesaplamaya hiç girme
+    try:
+        p = extract_parameters(kayit)
+    except InvalidHashError:
+        return False
+    return p.type is Type.ID and p.memory_cost <= 256 * 1024 and p.time_cost <= 10 and p.parallelism <= 8
+
 # 1. adım: herkesi tek seferde sarmala, düz MD5 tablodan silinsin
-for ad, eski in db.execute("SELECT ad, ozet FROM uyeler").fetchall():
-    # yalnızca hâlâ düz MD5 olan kaydı değiştir (bu arada giriş yapan kullanıcıyı ezme)
-    db.execute("UPDATE uyeler SET ozet = ? WHERE ad = ? AND ozet = ?", (SARMAL + ph.hash(eski), ad, eski))
-db.commit()
+def sarmala():
+    for ad, eski in db.execute("SELECT ad, ozet FROM uyeler").fetchall():
+        if not re.fullmatch(r"[0-9a-fA-F]{32}", eski or ""):
+            continue  # zaten sarmalanmış ya da Argon2id: yeniden çalıştırınca ikinci kez sarmalama
+        # yalnızca hâlâ aynı düz MD5 duruyorsa değiştir (bu arada parolasını değiştireni ezme)
+        db.execute("UPDATE uyeler SET ozet = ? WHERE ad = ? AND ozet = ?",
+                   (SARMAL + ph.hash(eski.lower()), ad, eski))
+    db.commit()
+
+sarmala()
+sarmala()  # yarıda kalıp yeniden başlatılmış gibi: kimseye dokunmamalı
 
 # 2. adım: giriş sırasında doğrula, gerekiyorsa tam yeniden hash'le
 def giris(ad: str, parola: str) -> bool:
     satir = db.execute("SELECT ozet FROM uyeler WHERE ad = ?", (ad,)).fetchone()
-    if satir is None:
-        ph.hash(parola)  # olmayan kullanıcıda da aynı süreyi harca
+    if satir is None or not satir[0]:
+        ph.hash(parola)  # olmayan kullanıcıda da benzer süre harca
         return False
     kayit = satir[0]
     sarmal = kayit.startswith(SARMAL)
+    argon_kaydi = kayit.removeprefix(SARMAL)
+    if not ayar_makul(argon_kaydi):
+        return False
     girdi = md5_hex(parola) if sarmal else parola
     try:
-        ph.verify(kayit.removeprefix(SARMAL), girdi)
+        ph.verify(argon_kaydi, girdi)
     except (VerificationError, InvalidHashError):
         return False
     if sarmal or ph.check_needs_rehash(kayit):
@@ -45,3 +65,10 @@ print("doğru parola :", giris("ayse", "deniz1990"))
 for ad, ozet in db.execute("SELECT ad, ozet FROM uyeler"):
     print(ad, ozet[:32] + "...")
 print("tekrar giriş :", giris("ayse", "deniz1990"))
+print("mert (1. adım iki kez çalıştı):", giris("mert", "Galata!34"))
+
+# kayıttaki tur sayısı 3'ten 300'e çıkarılmış bir hesap
+db.execute("INSERT INTO uyeler VALUES (?, ?)", ("can", ph.hash("x").replace(",t=3,", ",t=300,")))
+t0 = time.perf_counter()
+sonuc = giris("can", "x")
+print(f"t=300 kaydı   : {sonuc}, {(time.perf_counter() - t0) * 1000:.0f} ms")
